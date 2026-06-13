@@ -1,0 +1,35 @@
+{
+  "model_version": "v20260601",
+  "feature_drift": [
+    {
+      "feature": "amount",
+      "psi": 0.351,
+      "ks_pvalue": 0.0,
+      "status": "SIGNIFICANT"
+    },
+    {
+      "feature": "n_items",
+      "psi": 0.008,
+      "ks_pvalue": 0.8066,
+      "status": "stable"
+    },
+    {
+      "feature": "account_age_days",
+      "psi": 6.444,
+      "ks_pvalue": 0.0,
+      "status": "SIGNIFICANT"
+    },
+    {
+      "feature": "hour_of_day",
+      "psi": 0.008,
+      "ks_pvalue": 0.7784,
+      "status": "stable"
+    }
+  ],
+  "prediction_drift": {
+    "reference_mean_score": 0.3262,
+    "current_mean_score": 0.6559,
+    "change_pct": 101.1
+  },
+  "verdict": "RETRAIN RECOMMENDED"
+}
